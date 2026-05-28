@@ -1,0 +1,57 @@
+/* Shared page container styles */
+.page {
+  min-height: calc(100vh - 72px);
+  padding: 2rem;
+  margin: 1.25rem auto;
+  max-width: 1000px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Per-page visual differentiation */
+.home {
+  background: linear-gradient(135deg, #f0f8ff 0%, #dbeafe 100%);
+}
+.about {
+  background: linear-gradient(135deg, #fff7ed 0%, #ffe4b5 100%);
+}
+.dashboard {
+  background: linear-gradient(135deg, #f0fff4 0%, #bbf7d0 100%);
+}
+
+/* Navbar tweaks so pages don't feel cramped */
+nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(2,6,23,0.06);
+  align-items: center;
+}
+
+nav a {
+  color: #0f172a;
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background: rgba(2,6,23,0.04);
+}
+
+@media (max-width: 640px) {
+  .page {
+    margin: 0.5rem;
+    border-radius: 8px;
+    padding: 1.25rem;
+  }
+  nav {
+    gap: 0.5rem;
+    padding: 0.75rem 0.75rem;
+  }
+}
